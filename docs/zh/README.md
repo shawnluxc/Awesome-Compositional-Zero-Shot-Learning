@@ -106,7 +106,7 @@
 <details>
 <summary>阅读笔记</summary>
 
-- **Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models** (Puru Vaish, 2027). 比较欧氏、球面和双曲嵌入中用于识别未见组合的属性与物体表示。
+- **Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models** (Puru Vaish, 2027). 在 MIT-States、VAW-CZSL、UT-Zappos50K 和 Clothing16K 的测试划分上，用全部属性–物体配对作候选，比较不同嵌入几何下的基元与组合表示。代码包含评测实现。
 - **From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning** (Weize Li, 2026). 借助完形填空推理提取抽象语义，再据此重排候选组合。
 - **Progressive Reasoning with Primitive Correction for Compositional Zero-Shot Learning** (Ziyi Chen, 2026). 训练多模态语言模型，利用分步奖励，让属性与物体的预测相互校正。
 - **Concept-Aware Graph Convolutional Network for Compositional Zero-Shot Learning** (Yang Liu, 2025). 对共享基元的输入做交叉注意力，再用未见配对的可行性估计给概念图的边加权。

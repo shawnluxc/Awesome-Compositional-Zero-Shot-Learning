@@ -59,8 +59,8 @@
       "venue": "WACV 2027 (accepted)",
       "url": "https://arxiv.org/abs/2610.29811",
       "topic": "graphs",
-      "en": "Compares how Euclidean, spherical and hyperbolic embedding spaces encode primitives used to recognize novel pairs.",
-      "zh": "比较欧氏、球面和双曲嵌入中用于识别未见组合的属性与物体表示。",
+      "en": "Compares primitive and pair representations across embedding geometries on MIT-States, VAW-CZSL, UT-Zappos50K and Clothing16K test splits, using the full attribute–object product in the open-world setting. The code includes evaluation.",
+      "zh": "在 MIT-States、VAW-CZSL、UT-Zappos50K 和 Clothing16K 的测试划分上，用全部属性–物体配对作候选，比较不同嵌入几何下的基元与组合表示。代码包含评测实现。",
       "code": "https://github.com/nis-research/Compositionality-with-Primitives"
     },
     {

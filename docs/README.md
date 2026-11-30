@@ -106,7 +106,7 @@ What rule combines two familiar primitives into a new pair?
 <details>
 <summary>Reading notes</summary>
 
-- **Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models** (Puru Vaish, 2027). Compares how Euclidean, spherical and hyperbolic embedding spaces encode primitives used to recognize novel pairs.
+- **Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models** (Puru Vaish, 2027). Compares primitive and pair representations across embedding geometries on MIT-States, VAW-CZSL, UT-Zappos50K and Clothing16K test splits, using the full attribute–object product in the open-world setting. The code includes evaluation.
 - **From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning** (Weize Li, 2026). Uses cloze reasoning to model abstract semantics, then reranks candidate compositions.
 - **Progressive Reasoning with Primitive Correction for Compositional Zero-Shot Learning** (Ziyi Chen, 2026). Trains a multimodal language model to revise attributes and objects in both directions with step-level rewards.
 - **Concept-Aware Graph Convolutional Network for Compositional Zero-Shot Learning** (Yang Liu, 2025). Weights edges in a concept graph by the estimated feasibility of each unseen pair, using cross-attention on inputs that share a primitive.
